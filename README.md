@@ -1,6 +1,6 @@
 # Trip Fuel Calculator
 
-A simple single-file web tool built with plain HTML, CSS, and JavaScript to estimate how much fuel a trip will need and roughly how much it will cost. It is designed to be lightweight, easy to open in any browser, and helpful for quick trip planning without needing extra apps or setup.
+A web tool built with plain HTML, CSS, and JavaScript to estimate how much fuel a trip will need and roughly how much it will cost. It is designed to be lightweight, easy to open in any browser, and helpful for quick trip planning without needing extra apps or setup.
 
 Features
 - Fuel Type: Pick between Petrol and Diesel
