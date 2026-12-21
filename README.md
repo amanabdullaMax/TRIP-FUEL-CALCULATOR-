@@ -10,7 +10,7 @@ Features
 - Clear Button: Quickly wipes the number inputs and result box so you can run another calculation
 
 How to Use
-1. Open `index.html` in any web browser (or use the live GitHub Pages link).
+1. Open `index.html` in any web browser (or this link to use it https://amanabdullamax.github.io/TRIP-FUEL-CALCULATOR-/).
 2. Choose your Fuel Type (Petrol or Diesel).
 3. Enter the Distance (km) and your vehicle's Mileage (km per liter).
 4. Optionally select your Currency and type the Fuel Price (per liter).
